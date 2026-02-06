@@ -1,0 +1,34 @@
+# Environment files
+.env
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+backend/app
+backend/saga
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# Go
+backend/vendor/
+
+# Docker
+.docker/
